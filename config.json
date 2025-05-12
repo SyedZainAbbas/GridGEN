@@ -1,0 +1,28 @@
+{
+    "data": "graphpf",
+    "decoders": {
+        "1": "default",
+        "2": "mlp",
+        "3": "gcn",
+        "4": "iterative_gcn"
+    },
+    "decoder": 4,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "epochs": 3,
+    "latent_dim": 16,
+    "encoder_hidden_dim": 64,
+    "mlp_hidden_dim": [
+        128,
+        64,
+        32
+    ],
+    "gcn_hidden_dim": [
+        64,
+        32
+    ],
+    "dropout": 0.25,
+    "beta": 2,
+    "mlp_layers": 4,
+    "iterations": 3
+}

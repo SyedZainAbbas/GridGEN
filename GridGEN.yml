@@ -1,0 +1,10 @@
+name: GridGEN
+channels:
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - python=3.12
+  - conda-forge::pypsa
+  - anaconda::ipykernel
+  - sqlite=3.45.3
+prefix: /home/syed.abbas/miniconda3/envs/dingo
