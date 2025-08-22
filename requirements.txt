@@ -1,7 +1,6 @@
 Brotli==1.0.9
 exceptiongroup==1.2.2
 folium==0.14.0
-GDAL==3.9.0
 importlib_metadata==8.6.1
 ipykernel==6.29.5
 mapclassify==2.5.0
